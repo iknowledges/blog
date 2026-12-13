@@ -16,3 +16,4 @@
 * [Thinkorswim设置教程](thinkorswim-config.md)
 * [Trader Workstation设置教程](tws-config.md)
 * [LM Studio安装教程](lmstudio-install.md)
+* [RStudio安装教程](rstudio-install.md)
